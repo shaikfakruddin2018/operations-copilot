@@ -1,0 +1,6 @@
+streamlit>=1.32
+requests>=2.31
+snowflake-connector-python[pandas]>=3.7
+pandas>=2.0
+openai>=1.30
+plotly>=5.20
